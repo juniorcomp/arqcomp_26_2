@@ -1,0 +1,3 @@
+[submodule "DGEMM"]
+	path = DGEMM
+	url = https://github.com/juniorcomp/DGEMM.git
