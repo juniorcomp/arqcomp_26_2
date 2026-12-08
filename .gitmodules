@@ -1,3 +1,6 @@
 [submodule "DGEMM"]
 	path = DGEMM
 	url = https://github.com/juniorcomp/DGEMM.git
+[submodule "RISC-V"]
+	path = RISC-V
+	url = https://github.com/juniorcomp/RISC-V.git
